@@ -50,9 +50,13 @@
 
 ### 🧰 Languages & Tools
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,c,cpp,java,cs,html,css,react,nodejs,express,qt,opencv,supabase,postgres,sqlite,raspberrypi,linux,git,github,vscode&perline=11" alt="Python, JavaScript, TypeScript, C, C++, Java, C#, HTML, CSS, React, Node.js, Express, Qt, OpenCV, Supabase, PostgreSQL, SQLite, Raspberry Pi, Linux, Git, GitHub, VS Code" />
-</p>
+| Area | | What I use |
+|---|---|---|
+| **Languages** | <img src="https://skillicons.dev/icons?i=python,js,ts,cs" height="36" alt="" /> | Python · JavaScript · TypeScript · C# |
+| **UAV & Desktop** | <img src="https://skillicons.dev/icons?i=qt,opencv,raspberrypi" height="36" alt="" /> | PyQt · OpenCV · Raspberry Pi · MAVLink · ArduPilot |
+| **Web & Mobile** | <img src="https://skillicons.dev/icons?i=react,nodejs,express,html,css" height="36" alt="" /> | React · Node.js · Express · HTML · CSS · Capacitor |
+| **Databases** | <img src="https://skillicons.dev/icons?i=supabase,postgres,sqlite" height="36" alt="" /> | Supabase · PostgreSQL · SQLite |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,linux,vscode" height="36" alt="" /> | Git · GitHub · Linux · VS Code |
 
 ---
 
